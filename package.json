@@ -54,7 +54,7 @@
     "prettier": "3.8.5",
     "tsx": "4.22.4",
     "typescript": "6.0.3",
-    "upem": "11.0.0"
+    "upem": "11.0.3"
   },
   "scripts": {
     "build": "npm-run-all --node-run build:clean build:compile build:copy",
